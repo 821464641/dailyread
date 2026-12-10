@@ -1,8 +1,8 @@
 {
- "versionCode": 13,
- "versionName": "2.2",
+ "versionCode": 14,
+ "versionName": "2.3",
  "apk": "https://821464641.github.io/dailyread/app.apk",
- "size": 2435145,
- "sha256": "0d11b5e31776bb598a0e4f3aac373a0a9c02c1c506c16d7fefc90ab7e356fd08",
- "notes": "· 返回手势改为与系统一致的「从屏幕边缘滑入」（贴边起手或滑到极边缘均可）\n· 横向内移 >55px 且明显大于纵向位移才触发，避免误退\n· 全文配图点击放大、文末推荐链接清理等保持上一版效果"
+ "size": 2439315,
+ "sha256": "23bcdbfce7fe249679d3ad1d74ee9cb623e04130c8a860f5ee97136659b40a7a",
+ "notes": "· 返回改为系统级：边缘返回手势/返回键先交给页面栈，回到首页才退出 App\n· 图片放大支持双指缩放、拖动查看、双击放大/还原（Panzoom）\n· 关闭放大图点空白处即可"
 }
