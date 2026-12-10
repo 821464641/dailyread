@@ -1,8 +1,8 @@
 {
- "versionCode": 15,
- "versionName": "2.4",
+ "versionCode": 16,
+ "versionName": "2.5",
  "apk": "https://821464641.github.io/dailyread/app.apk",
- "size": 2463954,
- "sha256": "a1fed6aab90373706c2cd2436ec00c9639185572a2f48cb757bd37956d2407bb",
- "notes": "· 新增「历史专栏」，与 AI 知识专栏同级，各自折叠\n· 知识页改为专栏列表：每个专栏可单独展开/收起，状态会记住\n· 栏目数据源改为 notes.json（含 AI 知识 / 历史 两个专栏）"
+ "size": 2472146,
+ "sha256": "ebe8e1dc61d5b833ddd4fe9dac5e022517ba8803b49d8ed2bda4a6d77c597763",
+ "notes": "· 返回上一级时回到原来的阅读位置（不再每次跳回顶部）\n· 财新/南周等付费墙条目尝试用转载源补全全文"
 }
