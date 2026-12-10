@@ -1,8 +1,8 @@
 {
- "versionCode": 14,
- "versionName": "2.3",
+ "versionCode": 15,
+ "versionName": "2.4",
  "apk": "https://821464641.github.io/dailyread/app.apk",
- "size": 2439315,
- "sha256": "23bcdbfce7fe249679d3ad1d74ee9cb623e04130c8a860f5ee97136659b40a7a",
- "notes": "· 返回改为系统级：边缘返回手势/返回键先交给页面栈，回到首页才退出 App\n· 图片放大支持双指缩放、拖动查看、双击放大/还原（Panzoom）\n· 关闭放大图点空白处即可"
+ "size": 2463954,
+ "sha256": "a1fed6aab90373706c2cd2436ec00c9639185572a2f48cb757bd37956d2407bb",
+ "notes": "· 新增「历史专栏」，与 AI 知识专栏同级，各自折叠\n· 知识页改为专栏列表：每个专栏可单独展开/收起，状态会记住\n· 栏目数据源改为 notes.json（含 AI 知识 / 历史 两个专栏）"
 }
