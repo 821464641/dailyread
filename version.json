@@ -1,8 +1,8 @@
 {
- "versionCode": 17,
- "versionName": "2.6",
+ "versionCode": 18,
+ "versionName": "2.7",
  "apk": "https://821464641.github.io/dailyread/app.apk",
- "size": 2516340,
- "sha256": "901ec55aa1b5e0eef4575edc7bdbc544e2ee767cc43780623e7ca0ea1e482921",
- "notes": "· 返回上一级时回到原来的阅读位置（不再每次跳回顶部）\n· 财新/南周等付费墙条目尝试用转载源补全全文"
+ "size": 2639297,
+ "sha256": "945dff852ff8931903cbba280bc56985d80b390b0f798b3769087569cc17834b",
+ "notes": "· 长文（如《高欢编年》）新增自动目录：左侧抽屉，两级标题，点击跳转\n· 目录随阅读滚动高亮当前小节，可「上一节/下一节」\n· 顶部细进度条显示阅读进度"
 }
