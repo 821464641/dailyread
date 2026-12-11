@@ -1,8 +1,8 @@
 {
- "versionCode": 16,
- "versionName": "2.5",
+ "versionCode": 17,
+ "versionName": "2.6",
  "apk": "https://821464641.github.io/dailyread/app.apk",
- "size": 2472146,
- "sha256": "ebe8e1dc61d5b833ddd4fe9dac5e022517ba8803b49d8ed2bda4a6d77c597763",
+ "size": 2516340,
+ "sha256": "901ec55aa1b5e0eef4575edc7bdbc544e2ee767cc43780623e7ca0ea1e482921",
  "notes": "· 返回上一级时回到原来的阅读位置（不再每次跳回顶部）\n· 财新/南周等付费墙条目尝试用转载源补全全文"
 }
